@@ -59,7 +59,7 @@
     "eslint": "^10.16.0",
     "lint-staged": "^17.6.3",
     "simple-git-hooks": "^2.14.0",
-    "type-fest": "^5.10.0",
+    "type-fest": "^6.0.3",
     "typescript": "^6.0.3",
     "vitest": "^4.1.12"
   },
